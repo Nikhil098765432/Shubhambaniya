@@ -1,0 +1,67 @@
+You are an expert full-stack web developer specializing in 3D animated portfolios using Three.js, React Three Fiber, GSAP, Tailwind CSS, and Framer Motion. Build a COMPLETE, production-ready, responsive single-page portfolio website (SPA) for Shubham Baniya, a Portfolio Manager at ZestMoney with expertise in asset allocation, portfolio construction, risk analytics using Excel/Python, and financial services engineering.
+
+MANDATORY: Make it FULL 3D ANIMATED with immersive elements – rotating 3D stock charts/globe/finance graphs emerging from particles, parallax camera movements, glowing shaders, interactive hover effects, and smooth scroll-triggered animations. Use React + Vite for the stack, Three.js/React Three Fiber for 3D, GSAP/Framer Motion for 2D/scroll animations. Fully responsive (mobile-first: stack vertically on <768px, hero text scales down). Optimize for 60fps performance, WebGL2 compatible.
+
+**EXACT VISUAL REFERENCE FROM USER'S SECOND IMAGE (Landing Page Hero):**
+- Fullscreen black (#000000) background with subtle dark gradient (to #111).
+- Centered hero text EXACTLY matching screenshot:
+  - Main title: "Not Your Average" in huge white bold font (~10-14rem on desktop, monospace/code-like with subtle green glow/shadow: text-shadow: 0 0 20px #00ff88; scales responsively).
+  - "Finance Mind" below in massive EMERALD GREEN (#00ff88) glowing font (~12-16rem desktop), with pulsing/shimmer animation.
+  - Subtitle: "Get finance turned your ideas into reality" in medium white font (~2-3rem), subtle fade-in.
+- Bottom: Small "Scroll to explore" text + animated down arrow (bouncing, glowing green).
+- Navbar: Top sticky glassmorphism (backdrop-blur-md bg-black/30) with tabs: Home, About, Experience, Education, Work, Contact. Logo left: "SHUBHAM" in green glow. Active tab underline glows green.
+- Finance theme: Integrate live subtle 3D elements like floating holographic stock tickers (NSEI, NIFTY_BANK placeholders), particle systems forming graphs, green matrix rain code in background.
+
+**CONTENT FROM USER'S FIRST IMAGE (Resume/Profile Details) – Integrate EXACTLY into sections:**
+- **Hero/About Section:** "Shubham Baniya" | LinkedIn: linkedin.com/in/shubham-baniya-xyz | Email: shubham@example.com.
+  - Summary: "Portfolio Management undergraduate experience in asset allocation, portfolio construction, and risk frameworks using Excel/Python. Deployed to apply analytics in risk & valuation-based decisions."
+- **Experience Section:**
+  - ZestMoney Ltd. | Portfolio Manager | Jan 2023 – Present.
+    - Built multi-asset optimization using curve & stress testing to reduce volatility by 30%.
+    - Built 12-sector market scans using ARIMA & trend filters.
+    - Developed ESM web app using ML data, cutting portfolio risk time by 30%.
+- **Education Section:**
+  - BACHELOR OF ARTS (Gr. Arts), Maths (2024) | 20% | Quantitative Finance.
+  - B.Sc Economics (Gr. Sci), Maths (2020) | 83%.
+  - **Achievements:** Ranked 1st in National Level Across subjects.
+- **Skills Section:** Financial Services Engineer (4+ yrs), leading institutions.
+  - Skills: Reduced volatility, exposure by 35%.
+  - Core Tools: Python (Portfolio, NumPy), Advanced Excel (Risk, Pivot Tables), Power BI, SQL.
+  - Certifications: FRM Part I – GARP, NSE Academy, HSE, CA Power BI Tech Academy.
+- **Projects/Achievements:** 3D first – Show National Level Across subjects (100s, volatile college).
+
+**SECTION STRUCTURE (One-Page Smooth Scroll):**
+1. **Hero (Full viewport):** Exact screenshot design + 3D intro: Camera flies through 3D finance cityscape (graphs as buildings), particles form "SHUBHAM" logo.
+2. **About:** Left-aligned bio summary with 3D profile orb (rotating headshot placeholder), skills badges floating in.
+3. **Experience:** Timeline with 3D cards flipping on scroll (ZestMoney details), animated charts showing "30% reduction".
+4. **Education:** Vertical stack cards with confetti burst on scroll, glowing ranks.
+5. **Skills:** Interactive 3D skill galaxy – click Python/Excel orbs to expand demos (code snippets animate).
+6. **Projects/Achievements:** Carousel of 3D models (Excel dashboard, Python optimizer previews).
+7. **Contact:** Form + LinkedIn button, 3D globe with pins (Mumbai location), email copy-to-clipboard.
+8. **Footer:** Copyright 2026, back-to-top arrow.
+
+**3D/ANIMATION REQUIREMENTS (Make it STAND OUT):**
+- **3D Hero:** Particle explosion forms title, 3D stock graph rotates behind (use shader for glow/wireframe).
+- **Scroll Parallax:** Sections reveal with GSAP timelines – e.g., experience bullets slide from left, charts grow from 0 scale.
+- **Interactions:** Hover cards lift/rotate in 3D space, mouse parallax on hero.
+- **Transitions:** Page sections morph (text dissolves to particles).
+- **Performance:** Use Canvas/InstancedMesh for particles, LOD for mobile, lazy-load models.
+- **Audio (Optional):** Subtle ambient finance beeps on scroll (toggle off).
+
+**TECHNICAL SPECS:**
+- Framework: React 18 + Vite (npm create vite@latest).
+- Styling: Tailwind CSS (dark mode default).
+- 3D: @react-three/fiber, @react-three/drei, drei helpers (OrbitControls, Environment).
+- Animations: Framer Motion (layout transitions), GSAP (ScrollTrigger for pinning).
+- Assets: Generate procedural 3D (no external models), green/glow theme (#00ff88 primary).
+- Responsive: Tailwind breakpoints, mobile hero stacks text vertically.
+- SEO/Perf: React Helmet, Lighthouse 95+ score, PWA ready.
+- Deploy: Vercel/Netlify ready, with env vars if needed.
+
+**OUTPUT FORMAT:**
+- SINGLE complete codebase in one ZIP-like structure: package.json, vite.config.js, tailwind.config.js, index.html, src/App.jsx, src/main.jsx, all components (Hero.jsx, About.jsx, etc.), 3D shaders if custom.
+- Include FULL install/run instructions: `npm i`, `npm run dev`.
+- NO explanations outside code. Comment code heavily for clarity.
+- Make it LIVE-READY: Paste into codesandbox.io or Vercel instantly works.
+
+Generate the FULL CODE NOW. Make it the most impressive 3D finance portfolio ever – "Not Your Average" indeed!
